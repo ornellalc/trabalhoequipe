@@ -1,0 +1,87 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{45750545-0E39-4DED-B543-8476A1841E78}|equipe\\equipe.csproj|c:\\users\\aluno\\documents\\github\\trabalhoequipe\\equipe\\equipe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{45750545-0E39-4DED-B543-8476A1841E78}|equipe\\equipe.csproj|solutionrelative:equipe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45750545-0E39-4DED-B543-8476A1841E78}|equipe\\equipe.csproj|c:\\users\\aluno\\documents\\github\\trabalhoequipe\\equipe\\equipe\\objeto\\financeiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45750545-0E39-4DED-B543-8476A1841E78}|equipe\\equipe.csproj|solutionrelative:equipe\\objeto\\financeiro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45750545-0E39-4DED-B543-8476A1841E78}|equipe\\equipe.csproj|c:\\users\\aluno\\documents\\github\\trabalhoequipe\\equipe\\equipe\\objeto\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45750545-0E39-4DED-B543-8476A1841E78}|equipe\\equipe.csproj|solutionrelative:equipe\\objeto\\conexao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{45750545-0E39-4DED-B543-8476A1841E78}|equipe\\equipe.csproj|c:\\users\\aluno\\documents\\github\\trabalhoequipe\\equipe\\equipe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{45750545-0E39-4DED-B543-8476A1841E78}|equipe\\equipe.csproj|solutionrelative:equipe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\equipe\\Form1.cs",
+              "RelativeDocumentMoniker": "equipe\\Form1.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\equipe\\Form1.cs",
+              "RelativeToolTip": "equipe\\Form1.cs",
+              "ViewState": "AQIAAGMAAAAAAAAAAAAowDQAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T13:07:17.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "conexao.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\equipe\\objeto\\conexao.cs",
+              "RelativeDocumentMoniker": "equipe\\objeto\\conexao.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\equipe\\objeto\\conexao.cs",
+              "RelativeToolTip": "equipe\\objeto\\conexao.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAIwC0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T13:06:40.542Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "financeiro.cs",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\equipe\\objeto\\financeiro.cs",
+              "RelativeDocumentMoniker": "equipe\\objeto\\financeiro.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\equipe\\objeto\\financeiro.cs",
+              "RelativeToolTip": "equipe\\objeto\\financeiro.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAwwCAAAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T13:06:26.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\equipe\\Form1.cs",
+              "RelativeDocumentMoniker": "equipe\\Form1.cs",
+              "ToolTip": "C:\\Users\\Aluno\\Documents\\GitHub\\trabalhoequipe\\equipe\\equipe\\Form1.cs [Design]",
+              "RelativeToolTip": "equipe\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-03T12:40:46.359Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
